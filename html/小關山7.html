@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_379920e90a095c426e6849dc82f7bb32 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_379920e90a095c426e6849dc82f7bb32" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_379920e90a095c426e6849dc82f7bb32 = L.map(
+                "map_379920e90a095c426e6849dc82f7bb32",
+                {
+                    center: [23.2546, 120.90996],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_83fb00ac13ac5b73391b930b964e8d89 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_83fb00ac13ac5b73391b930b964e8d89.addTo(map_379920e90a095c426e6849dc82f7bb32);
+        
+    
+            var marker_f107f8d5c8497f76062970c4e967d941 = L.marker(
+                [23.2546, 120.90996],
+                {
+}
+            ).addTo(map_379920e90a095c426e6849dc82f7bb32);
+        
+    
+        var popup_e0678c2d7dc81e28d15e8a02c2a7c944 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_760446d334de811d5ef6f3de6c69a1df = $(`<div id="html_760446d334de811d5ef6f3de6c69a1df" style="width: 100.0%; height: 100.0%;">點 1</div>`)[0];
+                popup_e0678c2d7dc81e28d15e8a02c2a7c944.setContent(html_760446d334de811d5ef6f3de6c69a1df);
+            
+        
+
+        marker_f107f8d5c8497f76062970c4e967d941.bindPopup(popup_e0678c2d7dc81e28d15e8a02c2a7c944)
+        ;
+
+        
+    
+    
+            marker_f107f8d5c8497f76062970c4e967d941.bindTooltip(
+                `<div>
+                     點 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_6028cb8f53b1f7f479fa09106e31274a = L.marker(
+                [23.22807, 120.91178],
+                {
+}
+            ).addTo(map_379920e90a095c426e6849dc82f7bb32);
+        
+    
+        var popup_1156dfaaadd46980801d1b16257ce823 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9c237c3184ae43661b4c3696febda3e = $(`<div id="html_b9c237c3184ae43661b4c3696febda3e" style="width: 100.0%; height: 100.0%;">點 2</div>`)[0];
+                popup_1156dfaaadd46980801d1b16257ce823.setContent(html_b9c237c3184ae43661b4c3696febda3e);
+            
+        
+
+        marker_6028cb8f53b1f7f479fa09106e31274a.bindPopup(popup_1156dfaaadd46980801d1b16257ce823)
+        ;
+
+        
+    
+    
+            marker_6028cb8f53b1f7f479fa09106e31274a.bindTooltip(
+                `<div>
+                     點 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_54d06168273deadb7338588b96939b9b = L.marker(
+                [23.25517, 120.91023],
+                {
+}
+            ).addTo(map_379920e90a095c426e6849dc82f7bb32);
+        
+    
+        var popup_30652ef7a9b3de425bbc9d4a917c04ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d6f2ae32a3feedeb09178c481651f41c = $(`<div id="html_d6f2ae32a3feedeb09178c481651f41c" style="width: 100.0%; height: 100.0%;">點 3</div>`)[0];
+                popup_30652ef7a9b3de425bbc9d4a917c04ab.setContent(html_d6f2ae32a3feedeb09178c481651f41c);
+            
+        
+
+        marker_54d06168273deadb7338588b96939b9b.bindPopup(popup_30652ef7a9b3de425bbc9d4a917c04ab)
+        ;
+
+        
+    
+    
+            marker_54d06168273deadb7338588b96939b9b.bindTooltip(
+                `<div>
+                     點 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_64786b26aea482c542a0923495b9d755 = L.marker(
+                [23.25913, 120.91507],
+                {
+}
+            ).addTo(map_379920e90a095c426e6849dc82f7bb32);
+        
+    
+        var popup_c0dfbfdf80dea0a1a2182a8c956417a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1eaa95bfb7828d7d9ccc4f5a59e27891 = $(`<div id="html_1eaa95bfb7828d7d9ccc4f5a59e27891" style="width: 100.0%; height: 100.0%;">點 4</div>`)[0];
+                popup_c0dfbfdf80dea0a1a2182a8c956417a1.setContent(html_1eaa95bfb7828d7d9ccc4f5a59e27891);
+            
+        
+
+        marker_64786b26aea482c542a0923495b9d755.bindPopup(popup_c0dfbfdf80dea0a1a2182a8c956417a1)
+        ;
+
+        
+    
+    
+            marker_64786b26aea482c542a0923495b9d755.bindTooltip(
+                `<div>
+                     點 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_bf9fbdef6d5f23e38c921840a9d3fd0c = L.marker(
+                [23.27756, 120.91551],
+                {
+}
+            ).addTo(map_379920e90a095c426e6849dc82f7bb32);
+        
+    
+        var popup_abce774d93c7a9053589bb1e8518de78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fba67c892893f24e1b30fc8680ab0635 = $(`<div id="html_fba67c892893f24e1b30fc8680ab0635" style="width: 100.0%; height: 100.0%;">點 5</div>`)[0];
+                popup_abce774d93c7a9053589bb1e8518de78.setContent(html_fba67c892893f24e1b30fc8680ab0635);
+            
+        
+
+        marker_bf9fbdef6d5f23e38c921840a9d3fd0c.bindPopup(popup_abce774d93c7a9053589bb1e8518de78)
+        ;
+
+        
+    
+    
+            marker_bf9fbdef6d5f23e38c921840a9d3fd0c.bindTooltip(
+                `<div>
+                     點 5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_15f724ac4a44b92c8eacf2bd0ea9cbe6 = L.marker(
+                [23.27784, 120.91347],
+                {
+}
+            ).addTo(map_379920e90a095c426e6849dc82f7bb32);
+        
+    
+        var popup_3eb4d62152e4a7fc3347df6a1e8cb028 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92e46ebdd92aa2110d5ad0a062ff1e28 = $(`<div id="html_92e46ebdd92aa2110d5ad0a062ff1e28" style="width: 100.0%; height: 100.0%;">點 6</div>`)[0];
+                popup_3eb4d62152e4a7fc3347df6a1e8cb028.setContent(html_92e46ebdd92aa2110d5ad0a062ff1e28);
+            
+        
+
+        marker_15f724ac4a44b92c8eacf2bd0ea9cbe6.bindPopup(popup_3eb4d62152e4a7fc3347df6a1e8cb028)
+        ;
+
+        
+    
+    
+            marker_15f724ac4a44b92c8eacf2bd0ea9cbe6.bindTooltip(
+                `<div>
+                     點 6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_92ab44211d6cd8d6ea323c7c7f70d6a7 = L.marker(
+                [23.28556, 120.8981],
+                {
+}
+            ).addTo(map_379920e90a095c426e6849dc82f7bb32);
+        
+    
+        var popup_c05f22082b77338ece8d67ac4add7b45 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e68b3b525910bc8eb28affa6a4c5c065 = $(`<div id="html_e68b3b525910bc8eb28affa6a4c5c065" style="width: 100.0%; height: 100.0%;">點 7</div>`)[0];
+                popup_c05f22082b77338ece8d67ac4add7b45.setContent(html_e68b3b525910bc8eb28affa6a4c5c065);
+            
+        
+
+        marker_92ab44211d6cd8d6ea323c7c7f70d6a7.bindPopup(popup_c05f22082b77338ece8d67ac4add7b45)
+        ;
+
+        
+    
+    
+            marker_92ab44211d6cd8d6ea323c7c7f70d6a7.bindTooltip(
+                `<div>
+                     點 7
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
